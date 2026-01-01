@@ -1,48 +1,47 @@
-# BrainOS - iOS Smart Workspace
+# BrainOS 🧠
 
-## Requirements
-- Xcode 15+ (Required for SwiftData and iOS 17 SDK)
-- iOS 17.0+ Target
-- Swift 5.9+
+**Your Intelligence, Organized.**
 
-## Setup Instructions
+BrainOS is a comprehensive personal workspace application designed to act as your "second brain." It solves the problem of cognitive overload by unifying tasks, notes, calendar events, and AI assistance into a single, intelligent dashboard.
 
-1. **Create Xcode Project**
-   - Open Xcode and create a new App project named "BrainOS".
-   - Ensure "Interface" is **SwiftUI**.
-   - Ensure "Language" is **Swift**.
-   - Ensure "Storage" is **None** (We generate the SwiftData stack manually, but checking SwiftData is also fine if you replace the generated code).
-   - **Important**: Select the folder `/Users/varun/Desktop/Brain OS` (or drag the files into your new project).
+## 🚀 The Problem
+In today's fast-paced world, information is scattered across meaningful apps:
+- **Fragmentation**: Tasks in one app, events in a calendar, notes in another.
+- **Overwhelm**: It's hard to know what to focus on *right now*.
+- **Memory Leaks**: Ideas and to-dos get lost in the noise.
 
-2. **Add Files**
-   - Drag the `BrainOS` folder (containing Models, Views, etc.) into the Xcode Project Navigator.
-   - Ensure "Copy items if needed" is unchecked (since they are already there) or checked if moving them.
-   - Make sure all files are added to the "BrainOS" App Target.
+## 💡 The Solution: BrainOS
+BrainOS centralizes your digital life. It doesn't just store information; it helps you prioritize it.
 
-3. **Configure Info.plist**
-   You must add the following keys to your project's `Info.plist` to enable permissions (even for mocks like EventKit):
-   - `Privacy - Calendars Full Access Usage Description` (Value: "BrainOS needs access to show your upcoming events on the dashboard.")
-   - `Privacy - Calendars Usage Description` (Legacy fallback)
-   - `Privacy - Microphone Usage Description` (Value: "BrainOS uses the microphone to record voice notes.")
-   - `Privacy - Speech Recognition Usage Description` (Value: "BrainOS categorizes your voice notes.")
+### Key Features
 
-4. **Signing & Capabilities**
-   - Go to Project Settings > Signing & Capabilities.
-   - Select your Team to sign the app for a physical device.
-   - (Optional) Enable "iCloud" -> "CloudKit" if you want to test the Sync (code uses default container, will work locally without it).
+*   **centralized Dashboard**: A unified view of your day.
+    *   **Focus Mode**: Intelligently highlights the *one thing* you should do next (e.g., an upcoming meeting or an overdue high-priority task).
+    *   **Daily Snapshot**: Quick stats on what's ahead.
+*   **Unified Calendar**:
+    *   See tasks and calendar events on a single timeline.
+    *   Browse history to see what you accomplished on past days.
+*   **Smart Tasks**:
+    *   Task capture with priority tagging.
+    *   Deadline management.
+*   **Notes System**:
+    *   Pin important notes for quick access.
+    *   Searchable database of your thoughts.
+*   **AI Integration** (Beta):
+    *   Built-in AI assistant to help organize thoughts and answer questions.
 
-5. **Run**
-   - Select a Simulator (e.g., iPhone 15 Pro) or Device.
-   - Press Cmd+R.
+## 🛠 Tech Stack
+*   **Language**: Swift 5.9
+*   **UI Framework**: SwiftUI
+*   **Architecture**: MVVM + Dependency Injection
+*   **Storage**: SwiftData
+*   **Calendar**: EventKit
+*   **Data Flow**: `@Observable` (Observation Framework)
 
-## Troubleshooting
-- **Missing Module `SwiftData`**: Ensure your deployment target is set to iOS 17.0 or later.
-- **Preview Crashes**: Ensure `BrainOSModelContainer.preview` is being used in preview providers.
+## 📱 Getting Started
+1.  Clone the repository.
+2.  Open `Brain.xcodeproj` in Xcode 15+.
+3.  Run on iPhone Simulator (iOS 17.0+).
 
-## Features implemented
-- **Authentication**: Local Email/Pass Login.
-- **Onboarding**: 3-page intro.
-- **Dashboard**: Today's tasks, Overdue, Calendar integration (Read-only).
-- **Capture**: Text/Voice Input with Auto-Classification (Task vs Note).
-- **Tasks & Notes**: Full List, Filter, Search, Pin, Delete.
-- **Settings**: Profile, Reset Data, AI Assistant Chat (Mock).
+---
+*Built with focus and simplicity in mind.*
