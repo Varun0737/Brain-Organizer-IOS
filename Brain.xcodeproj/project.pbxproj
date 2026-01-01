@@ -37,6 +37,82 @@
 			);
 			target = 8B5CBF302F05E3A2005B7960 /* Brain */;
 		};
+		8B5CBFF52F05E436005B7960 /* Exceptions for "Brain" folder in "BrainTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				App/BrainOSApp.swift,
+				App/ContentView.swift,
+				Architecture.md,
+				Data/BrainOSModelContainer.swift,
+				Helpers/DIContainer.swift,
+				Helpers/Extensions.swift,
+				Helpers/Styles.swift,
+				Models/Note.swift,
+				Models/Tag.swift,
+				Models/Task.swift,
+				Models/UserProfile.swift,
+				README.md,
+				Repositories/BrainOSRepositories.swift,
+				Repositories/RepositoryProtocols.swift,
+				Services/AIService.swift,
+				Services/CalendarService.swift,
+				Services/NotificationService.swift,
+				Services/TextClassificationService.swift,
+				ShareExtension/ShareViewController.swift,
+				ViewModels/CaptureViewModel.swift,
+				ViewModels/DashboardViewModel.swift,
+				ViewModels/NoteListViewModel.swift,
+				ViewModels/OnboardingViewModel.swift,
+				ViewModels/SettingsViewModel.swift,
+				ViewModels/TaskListViewModel.swift,
+				Views/Capture/CaptureView.swift,
+				Views/Dashboard/DashboardView.swift,
+				Views/Notes/NoteListView.swift,
+				Views/Onboarding/LoginView.swift,
+				Views/Onboarding/OnboardingView.swift,
+				Views/Settings/SettingsView.swift,
+				Views/Tasks/TaskListView.swift,
+			);
+			target = 8B5CBF412F05E3A7005B7960 /* BrainTests */;
+		};
+		8B5CBFF62F05E436005B7960 /* Exceptions for "Brain" folder in "BrainUITests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				App/BrainOSApp.swift,
+				App/ContentView.swift,
+				Architecture.md,
+				Data/BrainOSModelContainer.swift,
+				Helpers/DIContainer.swift,
+				Helpers/Extensions.swift,
+				Helpers/Styles.swift,
+				Models/Note.swift,
+				Models/Tag.swift,
+				Models/Task.swift,
+				Models/UserProfile.swift,
+				README.md,
+				Repositories/BrainOSRepositories.swift,
+				Repositories/RepositoryProtocols.swift,
+				Services/AIService.swift,
+				Services/CalendarService.swift,
+				Services/NotificationService.swift,
+				Services/TextClassificationService.swift,
+				ShareExtension/ShareViewController.swift,
+				ViewModels/CaptureViewModel.swift,
+				ViewModels/DashboardViewModel.swift,
+				ViewModels/NoteListViewModel.swift,
+				ViewModels/OnboardingViewModel.swift,
+				ViewModels/SettingsViewModel.swift,
+				ViewModels/TaskListViewModel.swift,
+				Views/Capture/CaptureView.swift,
+				Views/Dashboard/DashboardView.swift,
+				Views/Notes/NoteListView.swift,
+				Views/Onboarding/LoginView.swift,
+				Views/Onboarding/OnboardingView.swift,
+				Views/Settings/SettingsView.swift,
+				Views/Tasks/TaskListView.swift,
+			);
+			target = 8B5CBF4B2F05E3A7005B7960 /* BrainUITests */;
+		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -44,6 +120,8 @@
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
 				8B5CBF542F05E3A7005B7960 /* Exceptions for "Brain" folder in "Brain" target */,
+				8B5CBFF52F05E436005B7960 /* Exceptions for "Brain" folder in "BrainTests" target */,
+				8B5CBFF62F05E436005B7960 /* Exceptions for "Brain" folder in "BrainUITests" target */,
 			);
 			path = Brain;
 			sourceTree = "<group>";
